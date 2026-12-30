@@ -2,6 +2,10 @@
 
 A custom Retrieval-Augmented Generation (RAG) project with a reproducible retrieval evaluation. The original RAG pipeline is preserved; Assignment 6 adds a 20-question golden set, dense baseline evaluation, BM25 + Reciprocal Rank Fusion (RRF) hybrid retrieval, experiment logging, and an optional LLM faithfulness judge.
 
+## DEMO SHORT VIDEO
+
+https://www.loom.com/share/b992f9088a5f4026a94b106768c59d86
+
 ## Requirements
 - Python 3.11+
 - [uv](https://docs.astral.sh/uv/)
