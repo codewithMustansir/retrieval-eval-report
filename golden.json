@@ -1,0 +1,183 @@
+[
+  {
+    "id": "q01",
+    "question": "What should an administrator do before a major WordPress update?",
+    "expected_answer": "Create a backup and test the update in a staging environment before applying it to the live site.",
+    "relevant_chunk_ids": [
+      "wordpress_basics_000"
+    ],
+    "question_type": "direct"
+  },
+  {
+    "id": "q02",
+    "question": "Which WordPress component controls the site's visual presentation, and which extends its functionality?",
+    "expected_answer": "Themes control presentation; plugins add or extend functionality.",
+    "relevant_chunk_ids": [
+      "wordpress_basics_000"
+    ],
+    "question_type": "direct"
+  },
+  {
+    "id": "q03",
+    "question": "Where should custom WordPress functionality be implemented instead of editing core files?",
+    "expected_answer": "Place custom functionality in a small custom plugin rather than editing WordPress core files or a parent theme.",
+    "relevant_chunk_ids": [
+      "wordpress_basics_000"
+    ],
+    "question_type": "paraphrase"
+  },
+  {
+    "id": "q04",
+    "question": "A store owner wants customers to choose sizes and colors for one catalog item. Which WooCommerce product type supports this?",
+    "expected_answer": "A variable product uses attributes and variations to represent options such as size or color.",
+    "relevant_chunk_ids": [
+      "woocommerce_000"
+    ],
+    "question_type": "scenario"
+  },
+  {
+    "id": "q05",
+    "question": "What should be tested before deploying a custom WooCommerce feature?",
+    "expected_answer": "Test product pages, cart calculations, checkout, order creation, emails, refunds where applicable, and mobile behavior.",
+    "relevant_chunk_ids": [
+      "woocommerce_000"
+    ],
+    "question_type": "direct"
+  },
+  {
+    "id": "q06",
+    "question": "What is the role of Liquid in a Shopify theme?",
+    "expected_answer": "Liquid is Shopify's templating language.",
+    "relevant_chunk_ids": [
+      "shopify_basics_000"
+    ],
+    "question_type": "direct"
+  },
+  {
+    "id": "q07",
+    "question": "How can a developer safely test Shopify theme changes before making them live?",
+    "expected_answer": "Preview and test changes on a development theme before publishing, then verify product, cart, checkout handoff, responsive layouts, and accessibility.",
+    "relevant_chunk_ids": [
+      "shopify_basics_000"
+    ],
+    "question_type": "scenario"
+  },
+  {
+    "id": "q08",
+    "question": "Which three Core Web Vitals are named in the performance document?",
+    "expected_answer": "Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS).",
+    "relevant_chunk_ids": [
+      "web_performance_000"
+    ],
+    "question_type": "keyword"
+  },
+  {
+    "id": "q09",
+    "question": "A page feels slow on mobile and contains a video hero and heavy animation. What possible issue does the guidance identify?",
+    "expected_answer": "A video hero, heavy animation, or third-party script may increase page weight or delay rendering, especially on mobile.",
+    "relevant_chunk_ids": [
+      "web_performance_000"
+    ],
+    "question_type": "scenario"
+  },
+  {
+    "id": "q10",
+    "question": "Name several ways to improve page loading and responsiveness without removing required functionality.",
+    "expected_answer": "Compress and properly size images, reduce unnecessary JavaScript and CSS, cache appropriate resources, use a CDN when useful, and improve server response time while preserving usability and required functionality.",
+    "relevant_chunk_ids": [
+      "web_performance_000"
+    ],
+    "question_type": "paraphrase"
+  },
+  {
+    "id": "q11",
+    "question": "How should PHP code safely handle untrusted data when querying a database and rendering HTML?",
+    "expected_answer": "Use prepared statements or a query builder rather than concatenating untrusted SQL values, and escape output when rendering HTML.",
+    "relevant_chunk_ids": [
+      "php_development_000"
+    ],
+    "question_type": "multi_concept"
+  },
+  {
+    "id": "q12",
+    "question": "What does Composer do in a PHP project, and which file describes dependencies?",
+    "expected_answer": "Composer is PHP's dependency manager, and composer.json describes project dependencies.",
+    "relevant_chunk_ids": [
+      "php_development_000"
+    ],
+    "question_type": "direct"
+  },
+  {
+    "id": "q13",
+    "question": "What information should not be exposed to visitors in a production PHP application?",
+    "expected_answer": "Detailed error information should be logged securely and not exposed to visitors in production.",
+    "relevant_chunk_ids": [
+      "php_development_000"
+    ],
+    "question_type": "paraphrase"
+  },
+  {
+    "id": "q14",
+    "question": "What is the difference between REST APIs and webhooks in the integration guidance?",
+    "expected_answer": "REST APIs use HTTP methods such as GET, POST, PUT, PATCH, and DELETE; webhooks let a service notify another system about an event.",
+    "relevant_chunk_ids": [
+      "api_integrations_000"
+    ],
+    "question_type": "multi_concept"
+  },
+  {
+    "id": "q15",
+    "question": "How can an integration avoid processing a webhook event more than once?",
+    "expected_answer": "Use deduplication or idempotent processing so the same event is not processed more than once, and verify webhook signatures when supported.",
+    "relevant_chunk_ids": [
+      "api_integrations_000"
+    ],
+    "question_type": "scenario"
+  },
+  {
+    "id": "q16",
+    "question": "What should a team consider when diagnosing a slow website hosted on shared infrastructure?",
+    "expected_answer": "Consider application code, database queries, caching, network conditions, and server resources rather than assuming a single cause.",
+    "relevant_chunk_ids": [
+      "hosting_and_servers_000",
+      "web_performance_000"
+    ],
+    "question_type": "multi_concept"
+  },
+  {
+    "id": "q17",
+    "question": "What is the distinction between shared hosting and VPS or dedicated environments?",
+    "expected_answer": "Shared hosting places multiple accounts on a common server, while VPS and dedicated environments provide different levels of isolation and control.",
+    "relevant_chunk_ids": [
+      "hosting_and_servers_000"
+    ],
+    "question_type": "direct"
+  },
+  {
+    "id": "q18",
+    "question": "Which security controls help protect administrator accounts and limit damage if an account is compromised?",
+    "expected_answer": "Use strong unique passwords, multi-factor authentication where available, and restrict privileges to the minimum necessary.",
+    "relevant_chunk_ids": [
+      "website_security_000"
+    ],
+    "question_type": "paraphrase"
+  },
+  {
+    "id": "q19",
+    "question": "What protections should WordPress forms and actions use against unauthorized or forged requests?",
+    "expected_answer": "Validate input, check authorization, and use nonces where appropriate to mitigate cross-site request forgery.",
+    "relevant_chunk_ids": [
+      "website_security_000"
+    ],
+    "question_type": "direct"
+  },
+  {
+    "id": "q20",
+    "question": "Which ecommerce measures can help assess checkout and customer-retention improvements?",
+    "expected_answer": "Track conversion rate, average order value, cart abandonment, repeat purchase rate, and acquisition cost.",
+    "relevant_chunk_ids": [
+      "ecommerce_growth_000"
+    ],
+    "question_type": "keyword"
+  }
+]
